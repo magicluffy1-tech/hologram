@@ -105,6 +105,10 @@ body.view{overflow:hidden}body.view #view{display:block}
 }
 @media (min-width:780px) and (max-height:559px){.hall{min-height:0;grid-template-columns:minmax(0,1fr) 330px}.stage{min-height:0}.intro{padding-top:14px;width:210px}h1{font-size:28px}#hello{display:none}.ask>p{font-size:15px}.ask .sl{grid-template-columns:1fr;gap:0}}
 @media print{body>*:not(#tpl){display:none!important}#tpl{display:block;color:#000}#tpl svg{display:block;margin:0 auto 6mm;break-inside:avoid}#tpl p{font-size:11pt;margin:0 0 4mm}@page{margin:10mm}html{background:#fff}}
+.madeby{width:max-content;margin:28px auto 0;display:flex;align-items:center;gap:7px;padding:4px 12px 4px 5px;border-radius:999px;background:rgba(255,255,255,.94);color:#333;font:500 13px 'Noto Sans KR',sans-serif;box-shadow:0 2px 8px rgba(0,0,0,.35);user-select:none}
+.madeby i{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#2e8b57;color:#fff;font:700 13px 'Noto Serif KR',serif;font-style:normal}
+.madeby b{font-weight:700}
+@media print{.madeby{display:none}}
 </style>
 </head>
 <body>
@@ -173,6 +177,7 @@ body.view{overflow:hidden}body.view #view{display:block}
   <ol><li>흰 종이에 크고 단순하게 그려요. 연필 선은 진하게, 색은 밝게 칠할수록 잘 보여요.</li><li>종이가 화면에 가득 차게 찍어요. 그늘이 져도 종이는 자동으로 지워져요.</li><li>[홀로그램 보기]를 누르고 가운데 네모에 투명 피라미드를 맞춰 올려요.</li><li>화면 밝기를 가장 높이고, 불을 끈 곳에서 옆에서 들여다봐요.</li></ol>
 </section>
 <footer>흔히 홀로그램이라고 부르지만, 정확히는 투명판의 반사를 이용한 '페퍼의 유령' 효과입니다. 올린 그림은 이 기기 안에서만 처리하고 어디에도 보내지 않아요.</footer>
+<div class="madeby" style="margin-bottom:32px" aria-label="Made by Cho"><i>C</i><span>Made by <b>Cho</b></span></div>
 
 <div id="view"><canvas id="full"></canvas><div id="viewUI"><span class="small" id="viewTip"></span><button class="btn" id="exit" type="button">나가기</button></div></div>
 <div id="tpl"></div>
